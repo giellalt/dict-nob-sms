@@ -6828,4 +6828,48 @@
       </tg>
     </mg>
   </e>
+  <e>
+    <lg>
+      <l pos="A">fornærmet</l>
+    </lg>
+    <mg>
+      <re>bli fornærmet</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_" pos="V">neeuʹrted</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="A">såret</l>
+    </lg>
+    <mg>
+      <re>bli såret</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_" pos="V">neeuʹrted</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="A">oppskaket</l>
+    </lg>
+    <mg>
+      <re>bli oppskaket</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_LAUKKÕÕLLÂD" pos="V">jättõõvvâd</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="A">syk</l>
+    </lg>
+    <mg>
+      <re>begynne å bli syk</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_PUEʹTTED" pos="V">puõʒškueʹtted</t>
+      </tg>
+    </mg>
+  </e>
 </r>

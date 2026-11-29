@@ -31578,6 +31578,7 @@
       <l pos="N">tur</l>
     </lg>
     <mg>
+      <re>reise</re>
       <semantics>
         <sem class="SPACE">MOTION</sem>
         <sem class="WORK">TRAVEL</sem>
@@ -31586,12 +31587,8 @@
         <t Contlex="N_KÄʹLBB" pos="N">mäʹtǩǩ</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">tur</l>
-    </lg>
     <mg>
+      <re>plass i rekkefølge</re>
       <tg xml:lang="sms">
         <t Contlex="N_VUÂRR" pos="N">vuârr</t>
       </tg>
@@ -34665,6 +34662,17 @@
       <re>om dyr: få spontanabort</re>
       <tg xml:lang="sms">
         <t Contlex="V_VÕʹLLʼJED" pos="V">suõʹppjed</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="N">apetitt</l>
+    </lg>
+    <mg>
+      <re>begynne å få apetitt</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_PUEʹTTED" pos="V">porstõvškueʹtted</t>
       </tg>
     </mg>
   </e>

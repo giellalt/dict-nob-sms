@@ -35,26 +35,6 @@
   </e>
   <e>
     <lg>
-      <l pos="V">bli fornærmet</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_" pos="V">neeuʹrted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">bli såret</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_" pos="V">neeuʹrted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
       <l pos="V">bøye seg</l>
     </lg>
     <mg>
@@ -80,6 +60,27 @@
     <mg>
       <tg xml:lang="sms">
         <t Contlex="V_PÕÕLLÂD" pos="V">njoođđâd</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="V">flyte</l>
+    </lg>
+    <mg>
+      <re>renne, strømme</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_TOBDDÂD" pos="V">kolggâd</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>holde seg flytende</re>
+      <semantics>
+        <sem class="SPACE">MOTION</sem>
+        <sem class="ENVIR">ELEMENT</sem>
+      </semantics>
+      <tg xml:lang="sms">
+        <t Contlex="V_SÄRNNAD" pos="V">kåbllad</t>
       </tg>
     </mg>
   </e>
@@ -292,16 +293,6 @@
     <mg>
       <tg xml:lang="sms">
         <t Contlex="V_" pos="V">mättʼted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">bli oppskaket</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_LAUKKÕÕLLÂD" pos="V">jättõõvvâd</t>
       </tg>
     </mg>
   </e>
@@ -750,177 +741,30 @@
   </e>
   <e>
     <lg>
-      <l pos="V">begynne å behandle</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_ČIÕKKÂD" pos="V">riõššâd</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å bli syk</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_PUEʹTTED" pos="V">puõʒškueʹtted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å fryse</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="IV_HEÂRRAD" pos="V">njuäđđad</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å få apetitt</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_PUEʹTTED" pos="V">porstõvškueʹtted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å glede seg, bli glad</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_" pos="V">rämmvueʹtted</t>
-        <t Contlex="V_PUEʹTTED" pos="V">rämmšeškueʹtted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å gå</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_ŠORRNED" pos="V">jåttʼted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å gå, ta en tur</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_ǨEEʹRJTED" pos="V">väʹʒʒled</t>
-        <t Contlex="IV_VIIKKÂD" pos="V">väʹʒʒlõõččâd</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å henge</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_ŠORRNED" pos="V">njuäckted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å joike</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_ŠKUEʹTTED" pos="V">leuʹddješkueʹtted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å kjøre</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_VUEJTED" pos="V">vuâjjled</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å koke</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_VÕʹLLʼJED" pos="V">tuõʹlddjed</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å lese</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_PUEʹTTED" pos="V">loǥškueʹtted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å mykne</l>
-    </lg>
-    <mg>
-      <re>om fisk i garnet</re>
-      <tg xml:lang="sms">
-        <t Contlex="IV_ČIÕKKÂD" pos="V">njuõccâd</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å slukne, roe seg, stilne</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_AIBBÂD" pos="V">rainnâd</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å snakke</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_ŠKUEʹTTED" pos="V">mainsteškueʹtted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">begynne å spise</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_PUEʹTTED" pos="V">porškueʹtted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
       <l pos="V">behandle</l>
     </lg>
     <mg>
+      <re>pleie, kurere</re>
       <semantics>
         <sem class="BODY">HEALTH</sem>
       </semantics>
       <tg xml:lang="sms">
         <t Contlex="V_VÕʹLLʼJED" pos="V">hoiʹddjed</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>drøfte, rutinebehandle</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_ČIÕKKÂD" pos="V">riõššâd</t>
+      </tg>
+      <tg xml:lang="sms">
+        <t Contlex="V_ČIÕKKÂD" pos="V">ǩiõttʼtõõllâd</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>behandle skinn</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_VÕʹLLʼJED" pos="V">teeʹmeed</t>
       </tg>
     </mg>
   </e>
@@ -3864,16 +3708,6 @@
   </e>
   <e>
     <lg>
-      <l pos="V">flyte</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_TOBDDÂD" pos="V">kolggâd</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
       <l pos="V">flytte</l>
     </lg>
     <mg>
@@ -4483,16 +4317,18 @@
       <l pos="V">fryse</l>
     </lg>
     <mg>
+      <re>føle seg kald</re>
+      <semantics>
+        <sem class="SENSE">PERCEPTION</sem>
+        <sem class="BODY">HEALTH</sem>
+      </semantics>
       <tg xml:lang="sms">
-        <t Contlex="V_AALǤTED" pos="V">jiõŋted</t>
+        <t Contlex="V_LAUKKÕÕLLÂD" pos="V">kâʹlmstõõllâd</t>
+        <t Contlex="V_LAUKKÕÕLLÂD" pos="V">kõlmstõõllâd</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">fryse</l>
-    </lg>
     <mg>
+      <re>bli til is, bli kald</re>
       <semantics>
         <sem class="BODY">HEALTH</sem>
         <sem class="ENVIR">WEATHER</sem>
@@ -4501,12 +4337,8 @@
         <t Contlex="V_HUÕLLÂD" pos="V">jiõŋŋâd</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">fryse</l>
-    </lg>
     <mg>
+      <re>om vann: bli til is</re>
       <semantics>
         <sem class="BODY">HEALTH</sem>
       </semantics>
@@ -4514,29 +4346,45 @@
         <t Contlex="V_CEʹPCCED" pos="V">kâʹlmmed</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">fryse</l>
-    </lg>
     <mg>
-      <semantics>
-        <sem class="SENSE">PERCEPTION</sem>
-        <sem class="BODY">HEALTH</sem>
-      </semantics>
+      <re>få til å fryse, gjøre kald</re>
       <tg xml:lang="sms">
-        <t Contlex="V_LAUKKÕÕLLÂD" pos="V">kâʹlmstõõllâd</t>
+        <t Contlex="V_AALǤTED" pos="V">jiõŋŋeed</t>
+      </tg>
+      <tg xml:lang="sms">
+        <t Contlex="V_AALǤTED" pos="V">kâʹlmmeed</t>
+      </tg>
+      <tg xml:lang="sms">
+        <t Contlex="V_AALǤTED" pos="V">jiõŋted</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>om innsjø: begynne å fryse til</re>
+      <tg xml:lang="sms">
+        <t Contlex="IV_HEÂRRAD" pos="V">njuäđđad</t>
+        <t Contlex="IV_HEÂRRAD" pos="V">njueʹđđed</t>
       </tg>
     </mg>
   </e>
   <e>
     <lg>
-      <l pos="V">fryse</l>
+      <l pos="V">forfryse</l>
     </lg>
     <mg>
-      <re>i hjel</re>
+      <re>fingre, tær</re>
       <tg xml:lang="sms">
         <t Contlex="IV_KUÕCCJED" pos="V">suučjed</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>sterkt, så f.eks. fingrene kjennes ut som de brenner</re>
+      <tg xml:lang="sms">
+        <t Contlex="IV_KUÕCCJED" pos="V">packkned</t>
+      </tg>
+    </mg>
+    <mg>
+      <tg xml:lang="sms">
+        <t Contlex="IV_KUÕCCJED" pos="V">kâlmmjed</t>
       </tg>
     </mg>
   </e>
@@ -4562,6 +4410,28 @@
       </semantics>
       <tg xml:lang="sms">
         <t Contlex="V_LAUKKÕÕLLÂD" pos="V">tolstõõllâd</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="V">fyre</l>
+    </lg>
+    <mg>
+      <re>varme, fyre</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_MÄʹHSSED" pos="V">peʹhtted</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="V">fyre</l>
+    </lg>
+    <mg>
+      <re>varme, fyre (f.eks. badstue)</re>
+      <tg xml:lang="sms">
+        <t Contlex="TV_SILTTEED" pos="V">paakkeed</t>
       </tg>
     </mg>
   </e>
@@ -5523,6 +5393,13 @@
         <t Contlex="V_LAUKKÕÕLLÂD" pos="V">räʹddjõõttâd</t>
       </tg>
     </mg>
+    <mg>
+      <re>begynne å glede seg, bli glad</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_" pos="V">rämmvueʹtted</t>
+        <t Contlex="V_PUEʹTTED" pos="V">rämmšeškueʹtted</t>
+      </tg>
+    </mg>
   </e>
   <e>
     <lg>
@@ -5885,21 +5762,56 @@
       <l pos="V">gå</l>
     </lg>
     <mg>
+      <re>gå til fots</re>
+      <semantics>
+        <sem class="WORK">ECONOMY</sem>
+        <sem class="SPACE">MOTION</sem>
+      </semantics>
       <tg xml:lang="sms">
-        <t Contlex="V_JÅÅʹTTED" pos="V">jååʹtted</t>
+        <t Contlex="IV_KÄʹDDED" pos="V">väʹʒʒed</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">gå</l>
-    </lg>
     <mg>
       <semantics>
         <sem class="SPACE">MOTION</sem>
       </semantics>
       <tg xml:lang="sms">
         <t Contlex="V_PÕÕLLÂD" pos="V">mõõnnâd</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>reise av sted</re>
+      <semantics>
+        <sem class="WORK"/>
+        <sem class="M_V_COMM"/>
+      </semantics>
+      <tg xml:lang="sms">
+        <t Contlex="V_VUEʹLǦǦED" pos="V">vueʹlǧǧed</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>forflytte seg</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_JÅÅʹTTED" pos="V">jååʹtted</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>til fots: gå, slentre</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_AALǤTED" pos="V">vaaʒʒčed</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>begynne å gå</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_ŠORRNED" pos="V">jåttʼted</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>begynne å gå, ta en tur</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_ǨEEʹRJTED" pos="V">väʹʒʒled</t>
+        <t Contlex="IV_VIIKKÂD" pos="V">väʹʒʒlõõččâd</t>
       </tg>
     </mg>
   </e>
@@ -6007,19 +5919,10 @@
   </e>
   <e>
     <lg>
-      <l pos="V">gå og bade, begynne å svømme</l>
+      <l pos="V">reise</l>
     </lg>
     <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_ǨIÕRGGNED" pos="V">vuõjjled</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">gå, reise</l>
-    </lg>
-    <mg>
+      <re>reise av sted</re>
       <semantics>
         <sem class="WORK"/>
         <sem class="M_V_COMM"/>
@@ -6031,7 +5934,7 @@
   </e>
   <e>
     <lg>
-      <l pos="V">gå, slentre</l>
+      <l pos="V">slentre</l>
     </lg>
     <mg>
       <tg xml:lang="sms">
@@ -6041,7 +5944,7 @@
   </e>
   <e>
     <lg>
-      <l pos="V">gå, spasere</l>
+      <l pos="V">spasere</l>
     </lg>
     <mg>
       <semantics>
@@ -6342,6 +6245,17 @@
     <mg>
       <tg xml:lang="sms">
         <t Contlex="V_SÄRNNAD" pos="V">repččad</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="V">henge</l>
+    </lg>
+    <mg>
+      <re>begynne å henge</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_ŠORRNED" pos="V">njuäckted</t>
       </tg>
     </mg>
   </e>
@@ -6961,6 +6875,12 @@
         <t Contlex="V_VÕʹLLʼJED" pos="V">leuʹddjed</t>
       </tg>
     </mg>
+    <mg>
+      <re>begynne å joike</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_ŠKUEʹTTED" pos="V">leuʹddješkueʹtted</t>
+      </tg>
+    </mg>
   </e>
   <e>
     <lg>
@@ -7198,6 +7118,12 @@
       <re>kjøre rundt</re>
       <tg xml:lang="sms">
         <t Contlex="V_SOLLEED" pos="V">vuâjeed</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>begynne å kjøre</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_VUEJTED" pos="V">vuâjjled</t>
       </tg>
     </mg>
   </e>
@@ -7742,12 +7668,11 @@
     <mg>
       <re>intransitivt: noe koker</re>
       <tg xml:lang="sms">
-        <t Contlex="V_SILTTEED" pos="V">ciireed</t>
         <t Contlex="V_KUÕSKKÂD" pos="V">tuõlddâd</t>
       </tg>
     </mg>
     <mg>
-      <re>transitivt: å koke noe</re>
+      <re>transitivt: å koke noe (f.eks. mat)</re>
       <semantics>
         <sem class="FOOD">DISH</sem>
       </semantics>
@@ -7756,7 +7681,25 @@
       </tg>
     </mg>
     <mg>
+      <re>transitivt: å få noe (vann) til å koke</re>
+      <semantics>
+        <sem class="FOOD">DISH</sem>
+      </semantics>
+      <tg xml:lang="sms">
+        <t Contlex="V_ǨEʹTTED" pos="V">tuõlddeed</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>intransitivt: om fett</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_SILTTEED" pos="V">ciireed</t>
+      </tg>
+    </mg>
+    <mg>
       <re>koke over</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_PÅǤSTED" pos="V">äbbad</t>
+      </tg>
       <tg xml:lang="sms">
         <t Contlex="V_PÅǤSTED" pos="V">äbsted</t>
       </tg>
@@ -7767,6 +7710,15 @@
         <t Contlex="V_VIIKKÂD" pos="V">pävvrõõššâd</t>
       </tg>
     </mg>
+    <mg>
+      <re>intransitivt: begynne å koke</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_VÕʹLLʼJED" pos="V">tuõʹlddjed</t>
+      </tg>
+      <tg xml:lang="sms">
+        <t Contlex="V_VÕʹLLʼJED" pos="V">tuõldškueʹtted</t>
+      </tg>
+    </mg>
   </e>
   <e>
     <lg>
@@ -7775,6 +7727,17 @@
     <mg>
       <tg xml:lang="sms">
         <t Contlex="V_VIIKKÂD" pos="V">pävvrõõššâd</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="V">simre</l>
+    </lg>
+    <mg>
+      <re>koke litt</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_VIIKKÂD" pos="V">tuõldsâʹstted</t>
       </tg>
     </mg>
   </e>
@@ -8512,14 +8475,16 @@
         <t Contlex="V_VIIKKÂD" pos="V">lookkâd</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">lese noe raskt</l>
-    </lg>
     <mg>
+      <re>lese noe raskt</re>
       <tg xml:lang="sms">
         <t Contlex="V_ǨIÕRGGNED" pos="V">lookkled</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>begynne å lese</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_PUEʹTTED" pos="V">loǥškueʹtted</t>
       </tg>
     </mg>
   </e>
@@ -9349,12 +9314,8 @@
         <t Contlex="V_TEEʹMEED" pos="V">teeʹmeed</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">myke opp skinn</l>
-    </lg>
     <mg>
+      <re>myke opp skinn</re>
       <tg xml:lang="sms">
         <t Contlex="V_MEINNAD" pos="V">meiddad</t>
       </tg>
@@ -9362,17 +9323,24 @@
   </e>
   <e>
     <lg>
-      <l pos="V">mykne, bli myk</l>
+      <l pos="V">mykne</l>
     </lg>
     <mg>
+      <re>bli myk</re>
       <tg xml:lang="sms">
         <t Contlex="V_" pos="V">temmned</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>om fisk i garnet</re>
+      <tg xml:lang="sms">
+        <t Contlex="IV_ČIÕKKÂD" pos="V">njuõccâd</t>
       </tg>
     </mg>
   </e>
   <e>
     <lg>
-      <l pos="V">må</l>
+      <l pos="V">måtte</l>
     </lg>
     <mg>
       <semantics>
@@ -9382,11 +9350,6 @@
         <t Contlex="V_VÕʹLLʼJED" pos="V">feʹrttjed</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">måtte</l>
-    </lg>
     <mg>
       <re>være nødt til</re>
       <semantics>
@@ -10439,6 +10402,17 @@
       <re>om dyr</re>
       <tg xml:lang="sms">
         <t Contlex="IV_TEEVVAD" pos="V">lååjjad</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="V">roe seg</l>
+    </lg>
+    <mg>
+      <re>begynne å slokne, roe seg, stilne</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_AIBBÂD" pos="V">rainnâd</t>
       </tg>
     </mg>
   </e>
@@ -11761,6 +11735,23 @@
         <t Contlex="IV_TOBDDÂD" pos="V">čackkâd</t>
       </tg>
     </mg>
+    <mg>
+      <re>begynne å slokne, stilne</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_AIBBÂD" pos="V">rainnâd</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="V">stilne</l>
+    </lg>
+    <mg>
+      <re>begynne å slokne, roe seg, stilne</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_AIBBÂD" pos="V">rainnâd</t>
+      </tg>
+    </mg>
   </e>
   <e>
     <lg>
@@ -11774,7 +11765,7 @@
   </e>
   <e>
     <lg>
-      <l pos="V">slukke, slå av</l>
+      <l pos="V">slukke</l>
     </lg>
     <mg>
       <tg xml:lang="sms">
@@ -11784,7 +11775,7 @@
   </e>
   <e>
     <lg>
-      <l pos="V" val="IV">slutte, ende</l>
+      <l pos="V" val="IV">ende</l>
     </lg>
     <mg>
       <tg xml:lang="sms">
@@ -11800,6 +11791,16 @@
       <tg xml:lang="sms">
         <t Contlex="V_TOBDDÂD" pos="V">jõskkâd</t>
         <t Contlex="V_" pos="V">looppted</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="V" val="IV">slutte</l>
+    </lg>
+    <mg>
+      <tg xml:lang="sms">
+        <t Contlex="IV_PÕÕLLÂD" pos="V" val="">puuttâd</t>
       </tg>
     </mg>
   </e>
@@ -11847,6 +11848,16 @@
       <re>med reim i siden</re>
       <tg xml:lang="sms">
         <t Contlex="V_KÄIGGŠED" pos="V">râvvšed</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="V">slå av</l>
+    </lg>
+    <mg>
+      <tg xml:lang="sms">
+        <t Contlex="V_SILTTEED" pos="V">čackkeed</t>
       </tg>
     </mg>
   </e>
@@ -12149,6 +12160,12 @@
       <re>snakke i ørska</re>
       <tg xml:lang="sms">
         <t Contlex="V_KUÄSTTAD" pos="V">meälttad</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>begynne å snakke, fortelle</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_ŠKUEʹTTED" pos="V">mainsteškueʹtted</t>
       </tg>
     </mg>
   </e>
@@ -12525,33 +12542,31 @@
         <t Contlex="V_PÕÕLLÂD" pos="V">poorrâd</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">spise med skje</l>
-    </lg>
     <mg>
+      <re>spise med skje</re>
       <tg xml:lang="sms">
         <t Contlex="V_RÕVVÂD" pos="V">kõʒʒâd</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">spise, innta et måltid</l>
-    </lg>
     <mg>
+      <re>innta et måltid</re>
       <tg xml:lang="sms">
         <t Contlex="V_LAUKKÕÕLLÂD" pos="V">stuällõõttâd</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>begynne å spise</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_PUEʹTTED" pos="V">porškueʹtted</t>
       </tg>
     </mg>
   </e>
   <e>
     <lg>
-      <l pos="V">splitte med tollekniv</l>
+      <l pos="V">splitte</l>
     </lg>
     <mg>
-      <re>røtter, årer</re>
+      <re>røtter, årer med tollekniv</re>
       <tg xml:lang="sms">
         <t Contlex="V_PÕÕLLÂD" pos="V">laannjâd</t>
       </tg>
@@ -13698,20 +13713,6 @@
   </e>
   <e>
     <lg>
-      <l pos="N">svømme</l>
-    </lg>
-    <mg>
-      <semantics>
-        <sem class="SPACE">MOTION</sem>
-        <sem class="ENVIR">ELEMENT</sem>
-      </semantics>
-      <tg xml:lang="sms">
-        <t Contlex="V_SÄRNNAD" pos="V">kåbllad</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
       <l pos="V">svømme</l>
     </lg>
     <mg>
@@ -13731,6 +13732,12 @@
         <t Contlex="V_LAUKKÕÕLLÂD" pos="V">vuõidõõttâd</t>
       </tg>
     </mg>
+    <mg>
+      <re>begynne å svømme</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_ǨIÕRGGNED" pos="V">vuõjjled</t>
+      </tg>
+    </mg>
   </e>
   <e>
     <lg>
@@ -13739,6 +13746,12 @@
     <mg>
       <tg xml:lang="sms">
         <t Contlex="V_LAUKKÕÕLLÂD" pos="V">vuõidõõttâd</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>gå og bade, begynne å svømme</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_ǨIÕRGGNED" pos="V">vuõjjled</t>
       </tg>
     </mg>
   </e>
@@ -15269,11 +15282,24 @@
   </e>
   <e>
     <lg>
-      <l pos="V">varme opp (vann)</l>
+      <l pos="V">varme</l>
     </lg>
     <mg>
+      <re>varme opp (vann)</re>
       <tg xml:lang="sms">
         <t Contlex="V_SILTTEED" pos="V">liõggeed</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>varme, fyre</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_MÄʹHSSED" pos="V">peʹhtted</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>varme, fyre (f.eks. badstue)</re>
+      <tg xml:lang="sms">
+        <t Contlex="TV_SILTTEED" pos="V">paakkeed</t>
       </tg>
     </mg>
   </e>
@@ -15294,27 +15320,6 @@
     <mg>
       <tg xml:lang="sms">
         <t Contlex="TV_PÕÕLLÂD" pos="V">paarrâd</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">varme, fyre</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="V_MÄʹHSSED" pos="V">peʹhtted</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="V">varme, fyre</l>
-    </lg>
-    <mg>
-      <re>f.eks. badstue</re>
-      <tg xml:lang="sms">
-        <t Contlex="TV_SILTTEED" pos="V">paakkeed</t>
       </tg>
     </mg>
   </e>
