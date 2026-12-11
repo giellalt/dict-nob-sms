@@ -3640,6 +3640,16 @@
         <t Contlex="N_TOLL" pos="N">toll</t>
       </tg>
     </mg>
+    <mg>
+      <re>fyre bål</re>
+      <semantics>
+        <sem class="HUMAN"/>
+        <sem class="WORK"/>
+      </semantics>
+      <tg xml:lang="sms">
+        <t Contlex="V_LAUKKÕÕLLÂD" pos="V">tolstõõllâd</t>
+      </tg>
+    </mg>
   </e>
   <e>
     <lg>
@@ -15821,6 +15831,12 @@
       <tg xml:lang="sms">
         <t Contlex="N_" pos="N">roočmas</t>
         <t Contlex="N_ÄÄʹREŠM" pos="N">ääʹrešm</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>om hud: bli kvisete</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_ŠORRNED" pos="V">råkkted</t>
       </tg>
     </mg>
   </e>
@@ -34330,6 +34346,17 @@
   </e>
   <e>
     <lg>
+      <l pos="V">ørefik</l>
+    </lg>
+    <mg>
+      <re>gi ørefik</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_SILTTEED" pos="V">pliâsneed</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
       <l pos="N">ørelapp</l>
     </lg>
     <mg>
@@ -34673,6 +34700,28 @@
       <re>begynne å få apetitt</re>
       <tg xml:lang="sms">
         <t Contlex="V_PUEʹTTED" pos="V">porstõvškueʹtted</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="N">narr</l>
+    </lg>
+    <mg>
+      <re>gjøre narr av</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_AALǤTED" pos="V">viggted</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="N">oppfyllelse</l>
+    </lg>
+    <mg>
+      <re>gå i oppfyllelse</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_KUÂĐˈĐJED" pos="V">teâuddjed</t>
       </tg>
     </mg>
   </e>
