@@ -8144,16 +8144,6 @@
   </e>
   <e>
     <lg>
-      <l pos="N">fremmed rein</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_PEÄLDD" pos="N">sǩeârkk</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
       <l pos="N">fremre lår</l>
     </lg>
     <mg>
@@ -10373,36 +10363,6 @@
   </e>
   <e>
     <lg>
-      <l pos="N">hannrein i sitt fjerde leveår</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_KÅÅDDAS" pos="N">kååddas</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">hannrein i sitt tredje leveår</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_" pos="N">vueiʹres</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">hannrein som er eldre enn tre år</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_KÄÄʹRBES" pos="N">sââʹrves</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
       <l pos="N">hans/hennes svigerfar (med familie, med følge)</l>
     </lg>
     <mg>
@@ -11695,16 +11655,6 @@
   </e>
   <e>
     <lg>
-      <l pos="N">hunnrein i sitt andre leveår</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_" pos="N">vuõnnjâl</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
       <l pos="N">hus</l>
     </lg>
     <mg>
@@ -11855,26 +11805,6 @@
       <re>for rein om sommeren når det er mye mygg</re>
       <tg xml:lang="sms">
         <t Contlex="N_PÂÂʹJJ" pos="N">ceâkksââʹjj</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">hvit rein</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_JUʹVJJ" pos="N">juʹvjj</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">hvitaktig (gråaktig) rein</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_JUʹVJJ" pos="N">ruõššjuʹvjj</t>
       </tg>
     </mg>
   </e>
@@ -12208,16 +12138,6 @@
       </semantics>
       <tg xml:lang="sms">
         <t Contlex="N_PẸSS" pos="N">jaškkrepp</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">hornløs rein</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_ÄLDD" pos="N">njolpp</t>
       </tg>
     </mg>
   </e>
@@ -17402,16 +17322,6 @@
   </e>
   <e>
     <lg>
-      <l pos="N">lys rein</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_KÅÅLVAK" pos="N">čuõivâk</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
       <l pos="N">lyst</l>
     </lg>
     <mg>
@@ -17457,16 +17367,6 @@
     <mg>
       <tg xml:lang="sms">
         <t Contlex="N_PÄIʹǨǨ" pos="N">läinnäiʹǧǧ</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">lånt rein</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_VUÕIVÂS" pos="N">luõikâs</t>
       </tg>
     </mg>
   </e>
@@ -19487,16 +19387,6 @@
     <mg>
       <tg xml:lang="sms">
         <t Contlex="N_SPÄʹSSEB" pos="N">määʹtec</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">mørk rein</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_" pos="N">samjad</t>
       </tg>
     </mg>
   </e>
@@ -22611,11 +22501,6 @@
         <t Contlex="N_" pos="N">vuälggat</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">rein</l>
-    </lg>
     <mg>
       <semantics>
         <sem class="ZOO">REINDEER</sem>
@@ -22625,54 +22510,119 @@
         <t Contlex="N_PUÄƷƷ" pos="N">puäʒʒ</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">rein med bastdekket gevir</l>
-    </lg>
     <mg>
+      <re>rein med bastdekket gevir</re>
       <tg xml:lang="sms">
         <t Contlex="N_ČUÄʹRVV" pos="N">näʹmmčuäʹrvv</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">rein med gevir</l>
-    </lg>
     <mg>
+      <re>rein med gevir</re>
       <tg xml:lang="sms">
         <t Contlex="N_PUÄƷƷ" pos="N">čuäʹrvvpuäʒʒ</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">rein som alltid er tilgjengelig</l>
-    </lg>
     <mg>
+      <re>rein som alltid er tilgjengelig</re>
       <tg xml:lang="sms">
         <t Contlex="N_PUÄƷƷ" pos="N">âʹlddpuäʒʒ</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">rein som har feiet av basten</l>
-    </lg>
     <mg>
+      <re>rein som har feiet av basten</re>
       <tg xml:lang="sms">
         <t Contlex="N_ČUÄʹRVV" pos="N">čõõlčuäʹrvv</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">rein som holdes i inngjerding</l>
-    </lg>
     <mg>
+      <re>rein som holdes i inngjerding</re>
       <tg xml:lang="sms">
         <t Contlex="N_PUÄƷƷ" pos="N">äiddpuäʒʒ</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>mørk rein</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_" pos="N">samjad</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>udressert rein</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_PÅÅTTAǨ" pos="N">spaaiʹliǩ</t>
+        <t Contlex="N_" pos="N">udam</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>utemmet rein</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_PUÄƷƷ" pos="N">luâttpuäʒʒ</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>fremmed rein</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_PEÄLDD" pos="N">sǩeârkk</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>hannrein i sitt fjerde leveår</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_KÅÅDDAS" pos="N">kååddas</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>hannrein i sitt tredje leveår</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_" pos="N">vueiʹres</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>hannrein som er eldre enn tre år</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_KÄÄʹRBES" pos="N">sââʹrves</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>hunnrein i sitt andre leveår</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_" pos="N">vuõnnjâl</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>hvit rein</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_JUʹVJJ" pos="N">juʹvjj</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>hvitaktig (gråaktig) rein</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_JUʹVJJ" pos="N">ruõššjuʹvjj</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>hornløs rein</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_ÄLDD" pos="N">njolpp</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>lys rein</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_KÅÅLVAK" pos="N">čuõivâk</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>lånt rein</re>
+      <tg xml:lang="sms">
+        <t Contlex="N_VUÕIVÂS" pos="N">luõikâs</t>
+      </tg>
+    </mg>
+    <mg>
+      <re>bli uten rein</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_LAUKKÕÕLLÂD" pos="V">puäʒʒtõõvvâd</t>
       </tg>
     </mg>
   </e>
@@ -25191,7 +25141,13 @@
         <t Contlex="N_TÄÄVTÕS" pos="N">puõccmõš</t>
       </tg>
     </mg>
+    <mg>
+      <tg xml:lang="sms">
+        <t Contlex="N_MUÕRR" pos="N">panntiõrvâsvuõtt</t>
+      </tg>
+    </mg>
   </e>
+
   <e>
     <lg>
       <l pos="N">sjukeseng</l>
@@ -31914,17 +31870,6 @@
   </e>
   <e>
     <lg>
-      <l pos="N">udressert rein</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_PÅÅTTAǨ" pos="N">spaaiʹliǩ</t>
-        <t Contlex="N_" pos="N">udam</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
       <l pos="N">uenighet</l>
     </lg>
     <mg>
@@ -32389,16 +32334,6 @@
       <tg xml:lang="sms">
         <t Contlex="N_" pos="N">mättʼtõsminister</t>
         <t Contlex="N_SPÄʹSSEB" pos="N">vuäʹppõsminiʹstter</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">utemmet rein</l>
-    </lg>
-    <mg>
-      <tg xml:lang="sms">
-        <t Contlex="N_PUÄƷƷ" pos="N">luâttpuäʒʒ</t>
       </tg>
     </mg>
   </e>
