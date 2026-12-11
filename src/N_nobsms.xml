@@ -8081,7 +8081,7 @@
   </e>
   <e>
     <lg>
-      <l pos="A">franskmann</l>
+      <l pos="N">franskmann</l>
     </lg>
     <mg>
       <tg xml:lang="sms">
@@ -8350,7 +8350,7 @@
   </e>
   <e>
     <lg>
-      <l pos="V">fuglejakt</l>
+      <l pos="N">fuglejakt</l>
     </lg>
     <mg>
       <re>være på fuglejakt</re>
@@ -22655,11 +22655,6 @@
         <t Contlex="N_MAINSTUMMUŠ" pos="N">puäʒʒhoiʹddjummuš</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">reindrift</l>
-    </lg>
     <mg>
       <semantics>
         <sem class="WORK"/>
@@ -22668,11 +22663,6 @@
         <t Contlex="N_PẸSS" pos="N">puäʒʒhåmm</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">reindrift</l>
-    </lg>
     <mg>
       <tg xml:lang="sms">
         <t Contlex="N_ŠOOMM" pos="N">puäʒʒtääll</t>
@@ -22738,11 +22728,6 @@
         <t Contlex="N_ÂʹǨǨED" pos="N">puäʒʒeeʹžžed</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">reineier</l>
-    </lg>
     <mg>
       <semantics>
         <sem class="WORK">ECONOMY</sem>
@@ -22764,11 +22749,6 @@
         <t Contlex="N_KAAV" pos="N">čoor</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">reinflokk</l>
-    </lg>
     <mg>
       <re>stor</re>
       <tg xml:lang="sms">
@@ -22790,11 +22770,6 @@
         <t Contlex="N_VUEʹSS" pos="N">vueʹss</t>
       </tg>
     </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="N">reinkalv</l>
-    </lg>
     <mg>
       <re>i alderen fra sin første høst til første sommer</re>
       <tg xml:lang="sms">
@@ -23006,19 +22981,6 @@
     <mg>
       <tg xml:lang="sms">
         <t Contlex="N_JUʹVJJ" pos="N">vuʹvdd</t>
-      </tg>
-    </mg>
-  </e>
-  <e>
-    <lg>
-      <l pos="A">rett</l>
-    </lg>
-    <mg>
-      <semantics>
-        <sem class="HUMAN">PEOPLE</sem>
-      </semantics>
-      <tg xml:lang="sms">
-        <t Contlex="N_MUÕRR" pos="N">tuõtt</t>
       </tg>
     </mg>
   </e>
@@ -34281,7 +34243,7 @@
   </e>
   <e>
     <lg>
-      <l pos="V">ørefik</l>
+      <l pos="N">ørefik</l>
     </lg>
     <mg>
       <re>gi ørefik</re>
@@ -34668,6 +34630,40 @@
       <re>stivfryse, få frostskader</re>
       <tg xml:lang="sms">
         <t Contlex="IV_ǨIÕRGGNED" pos="V">packkned</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="N">lekkerbisken</l>
+    </lg>
+    <mg>
+      <tg xml:lang="sms">
+        <t Contlex="A_KÄÄʹMES" pos="A">njääʹljes</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="N">moro</l>
+    </lg>
+    <mg>
+      <semantics>
+        <sem class="HUMAN"/>
+        <sem class="SENSE"/>
+      </semantics>
+      <tg xml:lang="sms">
+        <t Contlex="A_HÄÄʹSǨ" pos="A">hääʹsǩ</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
+      <l pos="N">trekk</l>
+    </lg>
+    <mg>
+      <tg xml:lang="sms">
+        <t Contlex="N_MUÕRÂŽ" pos="N">oolâž</t>
       </tg>
     </mg>
   </e>
