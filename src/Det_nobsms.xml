@@ -364,6 +364,17 @@
   </e>
   <e>
     <lg>
+      <l pos="V">hvilken</l>
+    </lg>
+    <mg>
+      <re>om antall</re>
+      <tg xml:lang="sms">
+        <t Contlex="V_TEEVVAD" pos="V">kââllad</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
       <l pos="Det">neste</l>
     </lg>
     <mg>

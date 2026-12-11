@@ -34725,4 +34725,15 @@
       </tg>
     </mg>
   </e>
+    <e>
+    <lg>
+      <l pos="N">frostskade</l>
+    </lg>
+    <mg>
+      <re>stivfryse, få frostskader</re>
+      <tg xml:lang="sms">
+        <t Contlex="IV_ǨIÕRGGNED" pos="V">packkned</t>
+      </tg>
+    </mg>
+  </e>
 </r>
