@@ -970,4 +970,14 @@
       </tg>
     </mg>
   </e>
+  <e>
+    <lg>
+      <l pos="N" type="Prop">Kjøøya</l>
+    </lg>
+    <mg>
+      <tg xml:lang="sms">
+        <t pos="N" type="Prop">Ǩiuʹjjsuâl</t>
+      </tg>
+    </mg>
+  </e>
 </r>
